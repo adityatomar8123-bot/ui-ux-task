@@ -1,42 +1,17 @@
 "use client";
 
 import { useEffect, useRef } from "react";
-import gsap from "gsap";
-import { ScrollTrigger } from "gsap/ScrollTrigger";
 
-if (typeof window !== "undefined") {
-  gsap.registerPlugin(ScrollTrigger);
-}
 
 export default function Statistics() {
   const containerRef = useRef<HTMLDivElement>(null);
 
-  useEffect(() => {
-    const element = containerRef.current;
-    if (element) {
-      gsap.fromTo(
-        element.querySelectorAll(".stat-item"),
-        { opacity: 0, y: 20 },
-        {
-          opacity: 1,
-          y: 0,
-          duration: 0.6,
-          stagger: 0.1,
-          scrollTrigger: {
-            trigger: element,
-            start: "top 85%",
-            toggleActions: "play none none none",
-          },
-        }
-      );
-    }
-  }, []);
-
+  
   const stats = [
-    { number: "5000+", label: "Attendees Registered" },
-    { number: "120+", label: "Startup Projects Built" },
-    { number: "40+", label: "Hands-on Workshops" },
-    { number: "50+", label: "Expert Tech Mentors" },
+    { number: "400+", label: "Undergraduate Engineers" },
+    { number: "10000", label: "Rupees Prize Pool" },
+    { number: "3", label: "Days of Innovation" },
+    { number: "1", label: "Impostor Remains" },
   ];
 
   return (

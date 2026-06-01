@@ -13,7 +13,7 @@ export default function Navbar() {
           {/* Logo */}
           <div className="flex-shrink-0 flex items-center">
             <span className="text-2xl font-bold text-blue-600 tracking-tight" style={{ fontFamily: "sans-serif" }}>
-              FutureForge
+              ACCelerate'26
             </span>
           </div>
 
@@ -57,7 +57,7 @@ export default function Navbar() {
             </button>
           </div>
 
-          {/* Mobile hamburger button - intentionally small/hard to tap */}
+          {/* Mobile hamburger button */}
           <div className="flex md:hidden">
             <button
               onClick={() => setIsOpen(!isOpen)}

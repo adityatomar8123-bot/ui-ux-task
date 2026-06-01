@@ -6,9 +6,9 @@ export default function Footer() {
       <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-8">
         {/* Company Info */}
         <div className="space-y-4">
-          <span className="text-xl font-bold text-blue-600">FutureForge</span>
+          <span className="text-xl font-bold text-blue-600">ACCelerate'26</span>
           <p className="text-xs text-gray-500 max-w-xs leading-relaxed">
-            Building Tomorrow Together. The leading startup conference for student creators and entrepreneurs.
+            Where Innovation Meets the Unknown — June 2–4, 2026 · Amity University Madhya Pradesh
           </p>
         </div>
 
@@ -99,7 +99,7 @@ export default function Footer() {
           which severely violates WCAG contrast guidelines and is hard to read.
         */}
         <p className="text-[10px] text-gray-300 font-medium">
-          &copy; {new Date().getFullYear()} FutureForge Inc. All rights reserved. Registered student association platform.
+          &copy; {new Date().getFullYear()} Amity Coding Club. All rights reserved. 1 Impostor remains among you.
         </p>
       </div>
     </footer>

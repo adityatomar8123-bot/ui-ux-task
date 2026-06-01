@@ -1,12 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import gsap from "gsap";
-import { ScrollTrigger } from "gsap/ScrollTrigger";
 
-if (typeof window !== "undefined") {
-  gsap.registerPlugin(ScrollTrigger);
-}
 
 export default function ContactForm() {
   const containerRef = useRef<HTMLDivElement>(null);
@@ -35,27 +30,7 @@ export default function ContactForm() {
     setFormData({ name: "", email: "", message: "" });
   };
 
-  useEffect(() => {
-    const element = containerRef.current;
-    if (element) {
-      gsap.fromTo(
-        element.querySelectorAll(".form-el"),
-        { opacity: 0, y: 20 },
-        {
-          opacity: 1,
-          y: 0,
-          duration: 0.5,
-          stagger: 0.1,
-          scrollTrigger: {
-            trigger: element,
-            start: "top 80%",
-            toggleActions: "play none none none",
-          },
-        }
-      );
-    }
-  }, []);
-
+  
   return (
     <section
       id="contact"

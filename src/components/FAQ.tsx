@@ -1,12 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import gsap from "gsap";
-import { ScrollTrigger } from "gsap/ScrollTrigger";
 
-if (typeof window !== "undefined") {
-  gsap.registerPlugin(ScrollTrigger);
-}
 
 export default function FAQ() {
   const containerRef = useRef<HTMLDivElement>(null);
@@ -27,27 +22,7 @@ export default function FAQ() {
     }));
   };
 
-  useEffect(() => {
-    const element = containerRef.current;
-    if (element) {
-      gsap.fromTo(
-        element.querySelectorAll(".faq-item"),
-        { opacity: 0, x: -20 },
-        {
-          opacity: 1,
-          x: 0,
-          duration: 0.5,
-          stagger: 0.1,
-          scrollTrigger: {
-            trigger: element,
-            start: "top 80%",
-            toggleActions: "play none none none",
-          },
-        }
-      );
-    }
-  }, []);
-
+  
   const faqs = [
     {
       q: "Who is eligible to participate in FutureForge?",
